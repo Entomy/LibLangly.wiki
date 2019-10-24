@@ -4,6 +4,7 @@ The base library **Stringier** holds extensions to `String` and `Char`. Each ext
  * **Do** work on the most generic type possible.
    * In most cases this means something like `IEnumerable<String>` rather than `String[]`.
    * Specific type overloads are allowable if they allow a unique algorithm with high performance. This is almost never the case and will require an addition to **Benchmarks**.
+ * **Do** fully document your additions. There is automatic documentation building that occurs, but you still need to add the actual documentation comments to the method.
  * **Do not** introduce global variables.
  * **Do not** depend on global variables in other libraries.
  * **Do not** perform in place modification; there should be no side effects.
