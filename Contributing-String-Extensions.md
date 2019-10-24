@@ -1,0 +1,11 @@
+The base library **Stringier** holds extensions to `String` and `Char`. Each extension method is conceptually a self contained environment. This makes extensions easy. There are a few requirements however.
+
+ * **Do** test your extension.
+ * **Do** work on the most generic type possible.
+   * In most cases this means something like `IEnumerable<String>` rather than `String[]`.
+   * Specific type overloads are allowable if they allow a unique algorithm with high performance. This is almost never the case and will require an addition to **Benchmarks**.
+ * **Do not** introduce global variables.
+ * **Do not** depend on global variables in other libraries.
+ * **Do not** perform in place modification; there should be no side effects.
+
+Remember, **Stringier**, the base library, is an extension library, providing additional utility. While things should perform well, this is not a high performance library.
